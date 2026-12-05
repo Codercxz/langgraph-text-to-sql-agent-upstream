@@ -50,10 +50,10 @@ The system follows a modular, stateful architecture combining **LangGraph**, **O
 │
 ├── configuration.py        # Environment setup and configurations
 ├── FastAPI.py              # API layer for backend integration
-├── langgraphagent.py       # Core LangGraph workflow and agent logic
-├── streamlitapp.py         # Streamlit frontend for user interaction
+├── langgraph_agent.py      # Core LangGraph workflow and agent logic
+├── streamlit_app.py        # Streamlit frontend for user interaction
 ├── text_to_SQL_Langchain_agent.ipynb   # Jupyter notebook (LangChain agent version)
-└── README.md
+├── README.md
 └── License
 
 ```
@@ -90,7 +90,7 @@ The system follows a modular, stateful architecture combining **LangGraph**, **O
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/Ginga1402/langgraph-text-to-sql-agent.git
+git clone https://github.com/IshaanLabs/langgraph-text-to-sql-agent.git
 cd langgraph-text-to-sql-agent
 ```
 
@@ -172,7 +172,7 @@ Contributions to this project are welcome! If you have ideas for improvements, b
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [License](License) file for details.
 
 ---
 
